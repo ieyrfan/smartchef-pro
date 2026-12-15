@@ -4,7 +4,7 @@ SmartChef Pro is a sophisticated, serverless cloud-native web application tailor
 
 ## 🚀 Live Demo
 - **Main Dashboard:** [http://smartchef-pro-frontend-xyz2026.s3-website-us-east-1.amazonaws.com/recipes](http://smartchef-pro-frontend-xyz2026.s3-website-us-east-1.amazonaws.com/recipes)
-- **Admin Panel:** [http://smartchef-pro-frontend-xyz2026.s3-website-us-east-1.amazonaws.com/admin](http://smartchef-pro-frontend-xyz2026.s3-website-us-east-1.amazonaws.com/admin) *(Use an email containing 'admin' to sign up for admin rights)*
+- **Admin Panel:** [http://smartchef-pro-frontend-xyz2026.s3-website-us-east-1.amazonaws.com/admin](http://smartchef-pro-frontend-xyz2026.s3-website-us-east-1.amazonaws.com/admin) *(admin accounts are promoted directly in the `Users` table)*
 
 ## 🌟 Features
 - **Live Cost Predictor:** Automatically fetches real-time market prices from official APIs (`data.gov.my` PriceCatcher, CPI, FuelPrice) to predict accurate dish costs.

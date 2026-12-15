@@ -10,7 +10,9 @@ export default function AdminPanel() {
 
   const fetchRecipes = async () => {
     try {
-      const res = await fetch('https://1yum1w15qk.execute-api.us-east-1.amazonaws.com/api-recipes?admin=true');
+      const res = await fetch('https://1yum1w15qk.execute-api.us-east-1.amazonaws.com/api-recipes', {
+        headers: { Authorization: `Bearer ${localStorage.getItem('token') || ''}` }
+      });
       const data = await res.json();
       setRecipes(Array.isArray(data) ? data : []);
     } catch (err) {
@@ -47,6 +49,10 @@ export default function AdminPanel() {
     try {
       await fetch('https://1yum1w15qk.execute-api.us-east-1.amazonaws.com/api-recipes', {
         method: 'PUT',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${localStorage.getItem('token') || ''}`
+        },
         body: JSON.stringify({ recipe_id: id, status })
       });
       fetchRecipes();

@@ -22,9 +22,9 @@ export default function RecipeDetail() {
       try { user = JSON.parse(userStr); } catch (e) {}
     }
 
-    // Mock fetching a recipe from DB
+    // Sample recipe content until the detail endpoint is wired up
     setTimeout(() => {
-      const isPremium = id === '1'; // Let's say recipe 1 is premium
+      const isPremium = id === '1';
 
       if (isPremium && (!user || user.tier !== 'PREMIUM')) {
         setError('PREMIUM_REQUIRED');
